@@ -19,7 +19,7 @@ class MovieForm(forms.ModelForm):
             'rating',
         ]
 
-       
+       # Custom labels for each field (how they appear in the form)
         labels = {
             'title': 'Title of the movie',
             'synopsis': 'Short plot summary',
@@ -35,7 +35,7 @@ class MovieForm(forms.ModelForm):
             'rating': 'Average rating (0-10)',
         }
 
-       
+         # Widgets change how the fields look in HTML
         widgets = {
             'release_date': forms.DateInput(attrs={'type': 'date'}),
             'announcement_date': forms.DateInput(attrs={'type': 'date'}),
